@@ -1,0 +1,131 @@
+.calculation-node {
+  margin-bottom: 1rem;
+}
+
+.calculation-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: box-shadow 0.2s;
+}
+
+.calculation-card:hover {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.calculation-content {
+  margin-bottom: 0.75rem;
+}
+
+.calculation-expression {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.starting-number {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.operation-expression {
+  color: #666;
+}
+
+.parent-result {
+  color: #059669;
+  font-weight: 500;
+}
+
+.operation-symbol {
+  color: #2563eb;
+  font-weight: 600;
+  margin: 0 0.25rem;
+}
+
+.result {
+  color: #059669;
+  font-weight: 600;
+}
+
+.calculation-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.username {
+  font-weight: 500;
+  color: #2563eb;
+}
+
+.timestamp {
+  color: #9ca3af;
+}
+
+.calculation-actions {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.btn-small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.operation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.operation-inputs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.operation-select {
+  padding: 0.4rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  min-width: 120px;
+}
+
+.operation-select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.operand-input {
+  flex: 1;
+  padding: 0.4rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.operand-input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.operation-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.calculation-children {
+  margin-top: 1rem;
+  padding-left: 1rem;
+  border-left: 2px solid #e5e7eb;
+}
+
+.error-message {
+  color: #ef4444;
+  font-size: 0.85rem;
+}

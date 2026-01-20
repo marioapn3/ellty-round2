@@ -1,0 +1,43 @@
+.create-calculation-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.create-calculation-form h3 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.create-calculation-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.create-calculation-form .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.create-calculation-form .form-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.create-calculation-form .form-group input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.create-calculation-form .error-message {
+  color: #ef4444;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.create-calculation-form .btn {
+  align-self: flex-start;
+}
